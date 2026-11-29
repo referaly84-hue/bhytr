@@ -1,0 +1,13 @@
+node_modules/
+node-compile-cache/
+build/
+dist/
+server.js
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+secrets.json
+data/secrets.json
+
